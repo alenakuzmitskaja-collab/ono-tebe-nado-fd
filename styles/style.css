@@ -12,7 +12,8 @@ body {
   background: #fff;
   color: #000;
   font-weight: 400
-  ;
+  overflow-x: hidden;
+
 }
 
 /* ===== HEADER ===== */
@@ -31,6 +32,8 @@ grid-template-columns: 1fr min-content 1fr;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+     color: #000;
+    font-style: normal;
 }
 .nav__list {
   display: flex;          
@@ -71,9 +74,7 @@ grid-template-columns: 1fr min-content 1fr;
   text-decoration: underline;
 }
 
-.contacts__address {
-  color: #000;
-}
+
 
 
 
@@ -84,7 +85,7 @@ grid-template-columns: 1fr min-content 1fr;
   max-width: 1100px;
   margin: 0 auto;
   padding: 40px;
-  background: #1a1a1a url("../images/download.jpg") center / cover no-repeat;
+  background: #1a1a1a url("../images/lotus-flower.png") center / cover no-repeat;
   color: #fff;
   display: grid;
   grid-template-rows: auto 1 fr auto;
@@ -101,7 +102,7 @@ grid-template-columns: 1fr min-content 1fr;
 }
 
 
-.hero__title,
+
 .hero__bottom {
   position: relative;
   z-index: 2;
@@ -265,13 +266,7 @@ grid-template-columns: 1fr min-content 1fr;
 }
 
 
-.overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.6);
-  z-index: 1;
-  pointer-events: none;
-}
+
 
 .lots__look-more-link {
   display: inline-block;
@@ -344,12 +339,12 @@ grid-template-columns: 1fr min-content 1fr;
   margin: 0 auto;
   padding: 60px 0;
   display: grid;
-  grid-template-columns: 1fr auto 1fr;   /* адрес | меню | соцсети */
+  grid-template-columns: 1fr auto 1fr;   
   gap: 40px;
   align-items: start;
 }
 
-/* Адрес — переиспользуем contacts, но без правого выравнивания */
+
 .footer .address {
   display: flex;
   flex-direction: column;
