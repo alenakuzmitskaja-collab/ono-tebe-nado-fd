@@ -28,7 +28,7 @@ grid-template-columns: 1fr min-content 1fr;
   gap: 40px;
 }
 
-.contacts__address{
+.contacts__address {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -36,9 +36,9 @@ grid-template-columns: 1fr min-content 1fr;
     font-style: normal;
 }
 .nav__list {
-  display: flex;          
-  gap: 30px;              
-  list-style: circle;     
+  display: flex;
+  gap: 30px;
+  list-style: circle;
   margin: 0;
   padding-left: 20px;
 }
@@ -194,15 +194,15 @@ grid-template-columns: 1fr min-content 1fr;
 
 .lots__card-list {
   display: flex;
-  flex-wrap: wrap;          
-  gap: 20px;               
-  list-style: none;         
+  flex-wrap: wrap;     
+  gap: 20px;       
+  list-style: none; 
   margin: 0;
   padding: 0;
 }
 
 .lots__card-list-item {
-  width: 334px;       
+  width: 334px;
   min-height: 596px;
   max-width: 100%;
 }
@@ -289,17 +289,17 @@ grid-template-columns: 1fr min-content 1fr;
 }
 
 .about__logo {
-  width: 240px;                     
+  width: 240px;            
   height: 240px;
   border-radius: 50%;
   background-color: #000;
   display: flex;
   align-items: center;
-  justify-content: center; 
+  justify-content: center;
 }
 
 .about__logo-image {
-  width: 140px;     
+  width: 140px;
   height: auto;
   display: block;
 }
