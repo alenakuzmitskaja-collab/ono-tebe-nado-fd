@@ -289,7 +289,7 @@ grid-template-columns: 1fr min-content 1fr;
 }
 
 .about__logo {
-  width: 240px;   
+  width: 240px;
   height: 240px;
   border-radius: 50%;
   background-color: #000;
