@@ -19,12 +19,14 @@ html, body {
 /* ===== HEADER ===== */
 .header {
 display: grid;
-grid-template-columns: 1fr auto 1fr;
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 30px 0;
+grid-template-columns: 5fr 1fr 5fr;
+  max-width: 1340px;
+  margin: 92px 49px 92px 51px;
+  font-size: 18px;
+  font-style: normal;
   align-items: center;
-  gap: 40px;
+  font-weight: 400;
+  color: #000;
 }
 
 .contacts__address {
@@ -211,6 +213,7 @@ grid-template-columns: 1fr auto 1fr;
   width: 334px;
   min-height: 596px;
   max-width: 100%;
+  flex-shrink: 0;
 }
 
 .card-link {
