@@ -117,7 +117,7 @@ grid-template-columns: 1fr auto 1fr;
 .hero__title {
   display: grid;
   grid-template-rows: repeat(3, auto);
-  font-size: 100px;
+  font-size: 120px;
   font-weight: 700;
   letter-spacing: 0.05em;
   line-height: 1;
@@ -193,7 +193,7 @@ grid-template-columns: 1fr auto 1fr;
 .lots {
   max-width: 1052px;
   margin: 0 auto;
-  padding: 60px 0;
+  padding: 180px 0 0;
 }
 
 .lots__heading {
@@ -285,7 +285,7 @@ grid-template-columns: 1fr auto 1fr;
 .about {
   max-width: 1052px;
   margin: 0 auto;
-  padding: 60px 0 140px;
+  padding: 35px 0 180px 47px;
   display: grid;
   grid-template-columns: 240px 1fr;
   gap: 73px;
@@ -295,7 +295,7 @@ grid-template-columns: 1fr auto 1fr;
 
 .about__column_logo {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
 }
 
 .about__logo {
