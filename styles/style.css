@@ -181,17 +181,20 @@ grid-template-columns: 1fr auto 1fr;
 }
 
 .hero__button {
-  display: inline-block;
-  padding: 12px 24px;
+  display: inline-flex;
+  padding: 0 24px;
   border: 1px solid #fff;
   color: #fff;
   text-decoration: none;
-  font-size: 14px;
+  font-size: 16px;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   transition: background 0.2s, color 0.2s;
   width: auto;
-  justify-self: end;
+  justify-content: center;
+  min-height: 51px;
+  align-items: center;
+  box-sizing: border-box;
 }
 
 .hero__button:hover {
