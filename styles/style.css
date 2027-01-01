@@ -96,7 +96,7 @@ grid-template-columns: 1fr auto 1fr;
   min-height: 757px;
   max-width: 1100px;
   margin: 0 auto;
-  padding: 40px;
+  padding: 0 50px 50px;
   background: #1a1a1a url("../images/lotus-flower.png") center / cover no-repeat;
   color: #fff;
   display: grid;
@@ -114,20 +114,26 @@ grid-template-columns: 1fr auto 1fr;
   pointer-events: none;
 }
 
-.hero__title {
+
+  .hero__title {
   display: grid;
   grid-template-rows: repeat(3, auto);
-  font-size: 120px;
+  font-size: 100px;
   font-weight: 700;
   letter-spacing: 0.05em;
   line-height: 1;
   margin: 0;
   color: #fff;
-  width: 100%;
+  width: 1000px;
+  height: 385px;
   position: relative;
   z-index: 2;
   align-content: space-between;
+  padding-top: 165px;
+  padding-left: 0;
+  box-sizing: border-box;
 }
+
 
 .hero__word {
   display: block;
@@ -158,9 +164,12 @@ grid-template-columns: 1fr auto 1fr;
   z-index: 2;
   display: grid;
   grid-template-columns: 1fr auto;
-  align-items: end;
+  align-items: center;
   width: 100%;
+  min-height: 51px;
+  margin-top: auto;
   gap: 20px;
+  box-sizing: border-box;
 }
 
 .hero__subtitle {
